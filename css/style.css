@@ -51,3 +51,5 @@ footer.site{background:var(--paper);border-top:1px solid var(--line);margin-top:
 footer.site a{color:var(--muted)}
 footer.site p{margin:.35rem 0}
 .disclosure{font-weight:600;color:var(--ink)}
+.headshot{float:right;width:220px;margin:0 0 16px 24px;border-radius:12px}
+@media (max-width:600px){.headshot{float:none;display:block;width:100%;max-width:280px;margin:0 auto 16px}}
