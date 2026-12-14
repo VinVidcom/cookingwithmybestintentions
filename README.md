@@ -61,7 +61,6 @@ On 2026-12-06 all four links still redirected to Amazon or Amazon's link service
 **Not used:**
 - The Fly By Jing link https://link.amazon/B0iYAWyV0. The only Fly By Jing Short (LuZehHsLC50) is still private and scheduled for Dec 9, so I didn't build a Fly By Jing section yet.
 - The hand-built `?tag=kaliedevonfar-20` URLs in the brief. They aren't Amazon-generated, so the rule rules them out.
-- The untagged recipe-book link `amazon.com/.../dp/B0GF8QTW5D` from old Short descriptions. It isn't an affiliate link and wasn't confirmed, so I left it out.
 
 ## LINK NEEDED placeholders (HTML comments in the pages)
 
